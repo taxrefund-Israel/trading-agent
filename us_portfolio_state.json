@@ -1,5 +1,5 @@
 {
-  "cash": 86039.73253223654,
+  "cash": 86099.5770777109,
   "positions": {},
   "trades": [
     {
@@ -363,6 +363,15 @@
       "ndx": 26746.095703125,
       "bull": false,
       "event": "status"
+    },
+    {
+      "date": "2026-12-01",
+      "value": 86099.58,
+      "spx": 7344.72998046875,
+      "dji": 50823.73046875,
+      "ndx": 27065.431640625,
+      "bull": false,
+      "event": "status"
     }
   ],
   "bull": false,
@@ -375,7 +384,7 @@
     "ndx": 29544.154296875
   },
   "tax_paid": 290.3023966464997,
-  "interest_earned": 94.04236039776485,
-  "cash_accrual_date": "2026-11-23",
+  "interest_earned": 153.88690587212756,
+  "cash_accrual_date": "2026-11-27",
   "mmf_source": "SGOV"
 }
