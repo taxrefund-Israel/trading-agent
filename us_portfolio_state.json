@@ -372,6 +372,15 @@
       "ndx": 27065.431640625,
       "bull": false,
       "event": "status"
+    },
+    {
+      "date": "2026-12-08",
+      "value": 86099.58,
+      "spx": 7222.5400390625,
+      "dji": 50420.609375,
+      "ndx": 26454.18359375,
+      "bull": false,
+      "event": "status"
     }
   ],
   "bull": false,
@@ -385,6 +394,6 @@
   },
   "tax_paid": 290.3023966464997,
   "interest_earned": 153.88690587212756,
-  "cash_accrual_date": "2026-11-27",
+  "cash_accrual_date": "2026-12-04",
   "mmf_source": "SGOV"
 }
