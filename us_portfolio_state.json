@@ -399,6 +399,15 @@
       "ndx": 27766.439453125,
       "bull": false,
       "event": "status"
+    },
+    {
+      "date": "2026-12-22",
+      "value": 86235.98,
+      "spx": 7349.16015625,
+      "dji": 49799.828125,
+      "ndx": 27897.916015625,
+      "bull": false,
+      "event": "status"
     }
   ],
   "bull": false,
